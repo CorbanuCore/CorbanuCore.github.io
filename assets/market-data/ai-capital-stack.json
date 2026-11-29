@@ -5,12 +5,12 @@
     "tier1Alerts": 1,
     "tier2Alerts": 1
   },
-  "generatedAt": "2026-11-29T08:02:23.402328Z",
+  "generatedAt": "2026-11-29T08:17:16.292622Z",
   "gpuMarket": {
     "metrics": [
       {
-        "availableGpuCount": 98,
-        "capacityWeightedMedian": 0.8,
+        "availableGpuCount": 100,
+        "capacityWeightedMedian": 0.733,
         "machineCount": 39,
         "max": 1.62,
         "median": 0.733,
@@ -21,37 +21,37 @@
         "status": "ok"
       },
       {
-        "availableGpuCount": 36,
+        "availableGpuCount": 39,
         "capacityWeightedMedian": 3.248,
-        "machineCount": 16,
-        "max": 4.667,
-        "median": 3.073,
+        "machineCount": 19,
+        "max": 4.719,
+        "median": 3.248,
         "min": 1.733,
         "p10": 1.733,
-        "p90": 4.033,
+        "p90": 4.161,
         "sku": "H100",
         "status": "ok"
       },
       {
-        "availableGpuCount": 67,
+        "availableGpuCount": 78,
         "capacityWeightedMedian": 4.133,
-        "machineCount": 28,
+        "machineCount": 30,
         "max": 6.908,
         "median": 4.0,
-        "min": 2.723,
-        "p10": 3.585,
-        "p90": 5.636,
+        "min": 2.705,
+        "p10": 3.595,
+        "p90": 5.501,
         "sku": "H200",
         "status": "ok"
       },
       {
-        "availableGpuCount": 60,
+        "availableGpuCount": 62,
         "capacityWeightedMedian": 8.737,
-        "machineCount": 11,
+        "machineCount": 12,
         "max": 11.875,
-        "median": 8.75,
+        "median": 8.744,
         "min": 6.562,
-        "p10": 8.737,
+        "p10": 7.624,
         "p90": 10.0,
         "sku": "B200",
         "status": "ok"
@@ -69,7 +69,7 @@
         "status": "ok"
       }
     ],
-    "observedAt": "2026-11-29T08:00:00Z",
+    "observedAt": "2026-11-29T08:15:00Z",
     "source": "Vast.ai"
   },
   "headline": "Leading stress is emerging, but the full trigger is not active",
@@ -794,18 +794,13 @@
       "value": false
     },
     {
-      "change": -60.0,
+      "change": -63.33,
       "change_unit": "% from 90-day observed high",
       "column": "leading",
-      "display_value": "$0.80 / GPU-hour",
+      "display_value": "$0.73 / GPU-hour",
       "expected_update": "every fifteen minutes",
       "freshness": "fresh",
       "history": [
-        {
-          "availableGpuCount": 61,
-          "observedAt": "2026-08-31T08:15:00Z",
-          "value": 1.087
-        },
         {
           "availableGpuCount": 64,
           "observedAt": "2026-08-31T08:30:00Z",
@@ -41970,14 +41965,19 @@
           "availableGpuCount": 98,
           "observedAt": "2026-11-29T08:00:00Z",
           "value": 0.8
+        },
+        {
+          "availableGpuCount": 100,
+          "observedAt": "2026-11-29T08:15:00Z",
+          "value": 0.733
         }
       ],
       "indicator_id": "vast_a100_rental",
       "interpretation": "Capacity-weighted spot asks proxy marginal neocloud pricing power.",
       "label": "A100 rental ask",
-      "last_source_check_at": "2026-11-29T08:00:00Z",
-      "note": "98 GPUs across 39 machines. Building historical baseline.",
-      "observed_at": "2026-11-29T08:00:00Z",
+      "last_source_check_at": "2026-11-29T08:15:00Z",
+      "note": "100 GPUs across 39 machines. Building historical baseline.",
+      "observed_at": "2026-11-29T08:15:00Z",
       "review_due_at": null,
       "reviewed_at": null,
       "source": {
@@ -41991,7 +41991,7 @@
       "tier": 2,
       "unit": "USD per GPU-hour",
       "update_method": "automatic rental offer search",
-      "value": 0.8
+      "value": 0.733
     },
     {
       "change": -45.87,
@@ -42001,11 +42001,6 @@
       "expected_update": "every fifteen minutes",
       "freshness": "fresh",
       "history": [
-        {
-          "availableGpuCount": 51,
-          "observedAt": "2026-08-31T08:15:00Z",
-          "value": 3.067
-        },
         {
           "availableGpuCount": 52,
           "observedAt": "2026-08-31T08:30:00Z",
@@ -83185,14 +83180,19 @@
           "availableGpuCount": 36,
           "observedAt": "2026-11-29T08:00:00Z",
           "value": 3.248
+        },
+        {
+          "availableGpuCount": 39,
+          "observedAt": "2026-11-29T08:15:00Z",
+          "value": 3.248
         }
       ],
       "indicator_id": "vast_h100_rental",
       "interpretation": "Capacity-weighted spot asks proxy marginal neocloud pricing power.",
       "label": "H100 rental ask",
-      "last_source_check_at": "2026-11-29T08:00:00Z",
-      "note": "36 GPUs across 16 machines. At least 20% below 90-day high while Blackwell capacity is listed.",
-      "observed_at": "2026-11-29T08:00:00Z",
+      "last_source_check_at": "2026-11-29T08:15:00Z",
+      "note": "39 GPUs across 19 machines. At least 20% below 90-day high while Blackwell capacity is listed.",
+      "observed_at": "2026-11-29T08:15:00Z",
       "review_due_at": null,
       "reviewed_at": null,
       "source": {
@@ -83216,11 +83216,6 @@
       "expected_update": "every fifteen minutes",
       "freshness": "fresh",
       "history": [
-        {
-          "availableGpuCount": 56,
-          "observedAt": "2026-08-31T08:15:00Z",
-          "value": 4.583
-        },
         {
           "availableGpuCount": 55,
           "observedAt": "2026-08-31T08:30:00Z",
@@ -124395,14 +124390,19 @@
           "availableGpuCount": 67,
           "observedAt": "2026-11-29T08:00:00Z",
           "value": 4.133
+        },
+        {
+          "availableGpuCount": 78,
+          "observedAt": "2026-11-29T08:15:00Z",
+          "value": 4.133
         }
       ],
       "indicator_id": "vast_h200_rental",
       "interpretation": "Capacity-weighted spot asks proxy marginal neocloud pricing power.",
       "label": "H200 rental ask",
-      "last_source_check_at": "2026-11-29T08:00:00Z",
-      "note": "67 GPUs across 28 machines. Building historical baseline.",
-      "observed_at": "2026-11-29T08:00:00Z",
+      "last_source_check_at": "2026-11-29T08:15:00Z",
+      "note": "78 GPUs across 30 machines. Building historical baseline.",
+      "observed_at": "2026-11-29T08:15:00Z",
       "review_due_at": null,
       "reviewed_at": null,
       "source": {
@@ -124426,11 +124426,6 @@
       "expected_update": "every fifteen minutes",
       "freshness": "fresh",
       "history": [
-        {
-          "availableGpuCount": 49,
-          "observedAt": "2026-08-31T08:15:00Z",
-          "value": 6.125
-        },
         {
           "availableGpuCount": 53,
           "observedAt": "2026-08-31T08:30:00Z",
@@ -165210,14 +165205,19 @@
           "availableGpuCount": 60,
           "observedAt": "2026-11-29T08:00:00Z",
           "value": 8.737
+        },
+        {
+          "availableGpuCount": 62,
+          "observedAt": "2026-11-29T08:15:00Z",
+          "value": 8.737
         }
       ],
       "indicator_id": "vast_b200_rental",
       "interpretation": "Capacity-weighted spot asks proxy marginal neocloud pricing power.",
       "label": "B200 rental ask",
-      "last_source_check_at": "2026-11-29T08:00:00Z",
-      "note": "60 GPUs across 11 machines. Building historical baseline.",
-      "observed_at": "2026-11-29T08:00:00Z",
+      "last_source_check_at": "2026-11-29T08:15:00Z",
+      "note": "62 GPUs across 12 machines. Building historical baseline.",
+      "observed_at": "2026-11-29T08:15:00Z",
       "review_due_at": null,
       "reviewed_at": null,
       "source": {
@@ -177305,14 +177305,19 @@
           "availableGpuCount": 7,
           "observedAt": "2026-11-29T08:00:00Z",
           "value": 9.375
+        },
+        {
+          "availableGpuCount": 7,
+          "observedAt": "2026-11-29T08:15:00Z",
+          "value": 9.375
         }
       ],
       "indicator_id": "vast_gb200_rental",
       "interpretation": "Capacity-weighted spot asks proxy marginal neocloud pricing power.",
       "label": "GB200 rental ask",
-      "last_source_check_at": "2026-11-29T08:00:00Z",
+      "last_source_check_at": "2026-11-29T08:15:00Z",
       "note": "7 GPUs across 3 machines. Building historical baseline.",
-      "observed_at": "2026-11-29T08:00:00Z",
+      "observed_at": "2026-11-29T08:15:00Z",
       "review_due_at": null,
       "reviewed_at": null,
       "source": {
