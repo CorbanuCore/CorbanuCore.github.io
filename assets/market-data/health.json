@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T00:16:09.090765Z",
+ "generatedAt": "2026-12-01T00:16:40.150462Z",
  "overall": "critical",
  "publishWarnHours": 25,
  "publishCriticalHours": 30,
@@ -12,7 +12,7 @@
     {
      "name": "site build",
      "status": "ok",
-     "detail": "health snapshot generated 2026-12-01T00:16:09.090765Z"
+     "detail": "health snapshot generated 2026-12-01T00:16:40.150462Z"
     }
    ],
    "status": "ok"
@@ -653,7 +653,7 @@
     {
      "name": "catalog",
      "status": "ok",
-     "detail": "35 instruments, generated 2.6h ago"
+     "detail": "35 instruments, generated 2.7h ago"
     }
    ],
    "status": "ok"
@@ -690,8 +690,8 @@
     },
     {
      "name": "inputs publication",
-     "status": "ok",
-     "detail": "state started; last verified 2026-11-30T23:17:38.404807Z; retry due None"
+     "status": "warn",
+     "detail": "state deferred; last verified 2026-11-30T23:17:38.404807Z; retry due 2026-12-01T00:17:35.584626+00:00"
     },
     {
      "name": "transcripts publication",
@@ -729,7 +729,7 @@
     {
      "name": "pipeline-hyperliquid-crypto-cross-daily.service",
      "status": "ok",
-     "detail": "state inactive; last attempt Mon 2026-11-30 00:15:21 UTC; last successful completion Mon 2026-11-30 00:16:39 UTC"
+     "detail": "state activating; last attempt Tue 2026-12-01 00:16:19 UTC; last successful completion Mon 2026-11-30 00:16:39 UTC"
     },
     {
      "name": "pipeline-macro-perp-vol-target-daily.service",
@@ -739,12 +739,12 @@
     {
      "name": "pipeline-current-signal-catalog-sync.service",
      "status": "ok",
-     "detail": "state inactive; last attempt Tue 2026-12-01 00:11:17 UTC; last successful completion Tue 2026-12-01 00:11:29 UTC"
+     "detail": "state inactive; last attempt Tue 2026-12-01 00:16:17 UTC; last successful completion Tue 2026-12-01 00:16:29 UTC"
     },
     {
      "name": "corbanu-market-lens-retry.service",
      "status": "ok",
-     "detail": "state inactive; last attempt Tue 2026-12-01 00:15:57 UTC; last successful completion Tue 2026-12-01 00:15:57 UTC"
+     "detail": "state activating; last attempt Tue 2026-12-01 00:16:27 UTC; last successful completion Tue 2026-12-01 00:15:57 UTC"
     },
     {
      "name": "pipeline-research-context-refresh.service",
@@ -769,7 +769,7 @@
     {
      "name": "corbanu-market-lens-inputs.service",
      "status": "ok",
-     "detail": "state activating; last attempt Tue 2026-12-01 00:05:08 UTC; last successful completion Mon 2026-11-30 23:16:53 UTC"
+     "detail": "state inactive; last attempt Tue 2026-12-01 00:05:08 UTC; last successful completion Tue 2026-12-01 00:16:35 UTC"
     }
    ],
    "status": "warn"
@@ -814,10 +814,10 @@
   },
   {
    "name": "pipeline-hyperliquid-crypto-cross-daily.service",
-   "state": "inactive",
+   "state": "activating",
    "result": "success",
-   "lastAttemptAt": "Mon 2026-11-30 00:15:21 UTC",
-   "lastExitAt": "Mon 2026-11-30 00:16:39 UTC",
+   "lastAttemptAt": "Tue 2026-12-01 00:16:19 UTC",
+   "lastExitAt": null,
    "exitStatus": "0",
    "lastSuccessAt": "Mon 2026-11-30 00:16:39 UTC"
   },
@@ -834,17 +834,17 @@
    "name": "pipeline-current-signal-catalog-sync.service",
    "state": "inactive",
    "result": "success",
-   "lastAttemptAt": "Tue 2026-12-01 00:11:17 UTC",
-   "lastExitAt": "Tue 2026-12-01 00:11:29 UTC",
+   "lastAttemptAt": "Tue 2026-12-01 00:16:17 UTC",
+   "lastExitAt": "Tue 2026-12-01 00:16:29 UTC",
    "exitStatus": "0",
-   "lastSuccessAt": "Tue 2026-12-01 00:11:29 UTC"
+   "lastSuccessAt": "Tue 2026-12-01 00:16:29 UTC"
   },
   {
    "name": "corbanu-market-lens-retry.service",
-   "state": "inactive",
+   "state": "activating",
    "result": "success",
-   "lastAttemptAt": "Tue 2026-12-01 00:15:57 UTC",
-   "lastExitAt": "Tue 2026-12-01 00:15:57 UTC",
+   "lastAttemptAt": "Tue 2026-12-01 00:16:27 UTC",
+   "lastExitAt": null,
    "exitStatus": "0",
    "lastSuccessAt": "Tue 2026-12-01 00:15:57 UTC"
   },
@@ -886,12 +886,12 @@
   },
   {
    "name": "corbanu-market-lens-inputs.service",
-   "state": "activating",
+   "state": "inactive",
    "result": "success",
    "lastAttemptAt": "Tue 2026-12-01 00:05:08 UTC",
-   "lastExitAt": null,
+   "lastExitAt": "Tue 2026-12-01 00:16:35 UTC",
    "exitStatus": "0",
-   "lastSuccessAt": "Mon 2026-11-30 23:16:53 UTC"
+   "lastSuccessAt": "Tue 2026-12-01 00:16:35 UTC"
   }
  ],
  "sources": [
@@ -2580,16 +2580,17 @@
   },
   {
    "mode": "inputs",
-   "state": "started",
-   "updatedAt": "2026-12-01T00:07:57.551335Z",
+   "state": "deferred",
+   "updatedAt": "2026-12-01T00:16:35.584603Z",
    "lastAttemptAt": "2026-12-01T00:07:57.551335Z",
-   "generatedAt": "2026-11-30T23:16:27.779924Z",
-   "pushedAt": "2026-11-30T23:16:44.029128Z",
-   "commit": "f5b6812a40dd9ee4d0e18174840ac8f103475fc8",
+   "generatedAt": "2026-12-01T00:16:17.181792Z",
+   "pushedAt": "2026-12-01T00:16:28.621037Z",
+   "commit": "43de6c0bbc2f90c8f6c9264a30a1ba08d79ab34a",
    "lastSuccessAt": "2026-11-30T23:17:38.404807Z",
    "verifiedAt": "2026-11-30T23:17:38.404807Z",
    "verifiedCommit": "f5b6812a40dd9ee4d0e18174840ac8f103475fc8",
-   "deferredAt": "2026-11-30T23:17:00.292805Z"
+   "deferredAt": "2026-12-01T00:16:35.584603Z",
+   "retryDueAt": "2026-12-01T00:17:35.584626+00:00"
   },
   {
    "mode": "transcripts",
