@@ -771,7 +771,7 @@
           .sort((a, b) => Math.abs(b.divergence24hPct) - Math.abs(a.divergence24hPct))
           .slice(0, 5);
         grid.innerHTML = top.map((e) => `
-          <a class="moves-row" href="/${e.slug}/">
+          <a class="moves-row" href="https://goodalexander.com/markets/${e.slug}/">
             <span style="text-align:left"><strong>${e.symbol}</strong><span class="moves-name">${e.name}</span></span>
             <span><small>24h</small><span class="${cls(e.change24hPct)}">${fmt(e.change24hPct)}</span></span>
             <span><small>Peers</small><span class="${cls(e.peerAvg24hPct)}">${fmt(e.peerAvg24hPct)}</span></span>

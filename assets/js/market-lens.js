@@ -602,7 +602,7 @@
       picker.appendChild(group);
     });
     picker.addEventListener("change", () => {
-      window.location.href = `/${picker.value}/`;
+      window.location.href = `https://goodalexander.com/markets/${picker.value}/`;
     });
   }
 

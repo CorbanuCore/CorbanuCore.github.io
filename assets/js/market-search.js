@@ -32,7 +32,7 @@
     }
 
     function go(item) {
-      if (item && item.slug) window.location.href = `/${item.slug}/`;
+      if (item && item.slug) window.location.href = `https://goodalexander.com/markets/${item.slug}/`;
     }
 
     function rank(item, query) {
