@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T08:01:20.065753Z",
+ "generatedAt": "2026-12-22T08:01:27.768374Z",
  "overall": "critical",
  "publishWarnHours": 25,
  "publishCriticalHours": 30,
@@ -12,7 +12,7 @@
     {
      "name": "site build",
      "status": "ok",
-     "detail": "health snapshot generated 2026-12-22T08:01:20.065753Z"
+     "detail": "health snapshot generated 2026-12-22T08:01:27.768374Z"
     }
    ],
    "status": "ok"
@@ -472,7 +472,7 @@
     {
      "name": "ai publication",
      "status": "ok",
-     "detail": "state started; last verified 2026-12-22T07:47:16.852442Z; retry due None"
+     "detail": "state generated; last verified 2026-12-22T07:47:16.852442Z; retry due None"
     },
     {
      "name": "full publication",
@@ -529,13 +529,13 @@
     },
     {
      "name": "pipeline-current-signal-catalog-sync.service",
-     "status": "ok",
-     "detail": "state activating; last attempt Tue 2026-12-22 08:01:20 UTC; last successful completion Sun 2026-12-06 16:16:28 UTC"
+     "status": "warn",
+     "detail": "state failed; last attempt Tue 2026-12-22 08:01:20 UTC; last successful completion Sun 2026-12-06 16:16:28 UTC"
     },
     {
      "name": "corbanu-market-lens-retry.service",
      "status": "ok",
-     "detail": "state inactive; last attempt Tue 2026-12-22 08:00:57 UTC; last successful completion Tue 2026-12-22 08:00:57 UTC"
+     "detail": "state activating; last attempt Tue 2026-12-22 08:01:27 UTC; last successful completion Tue 2026-12-22 08:00:57 UTC"
     },
     {
      "name": "pipeline-research-context-refresh.service",
@@ -623,19 +623,19 @@
   },
   {
    "name": "pipeline-current-signal-catalog-sync.service",
-   "state": "activating",
-   "result": "success",
+   "state": "failed",
+   "result": "exit-code",
    "lastAttemptAt": "Tue 2026-12-22 08:01:20 UTC",
-   "lastExitAt": null,
-   "exitStatus": "0",
+   "lastExitAt": "Tue 2026-12-22 08:01:21 UTC",
+   "exitStatus": "1",
    "lastSuccessAt": "Sun 2026-12-06 16:16:28 UTC"
   },
   {
    "name": "corbanu-market-lens-retry.service",
-   "state": "inactive",
+   "state": "activating",
    "result": "success",
-   "lastAttemptAt": "Tue 2026-12-22 08:00:57 UTC",
-   "lastExitAt": "Tue 2026-12-22 08:00:57 UTC",
+   "lastAttemptAt": "Tue 2026-12-22 08:01:27 UTC",
+   "lastExitAt": null,
    "exitStatus": "0",
    "lastSuccessAt": "Tue 2026-12-22 08:00:57 UTC"
   },
@@ -2345,10 +2345,10 @@
  "publishing": [
   {
    "mode": "ai",
-   "state": "started",
-   "updatedAt": "2026-12-22T08:01:12.906596Z",
+   "state": "generated",
+   "updatedAt": "2026-12-22T08:01:24.879661Z",
    "lastAttemptAt": "2026-12-22T08:01:12.906596Z",
-   "generatedAt": "2026-12-22T07:46:29.303259Z",
+   "generatedAt": "2026-12-22T08:01:24.879661Z",
    "pushedAt": "2026-12-22T07:46:36.051620Z",
    "commit": "2ee0a192a63718e6e164c057ed67ea620de5670c",
    "lastSuccessAt": "2026-12-22T07:47:16.852442Z",
