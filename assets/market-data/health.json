@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:13:44.909861Z",
+ "generatedAt": "2026-12-24T07:16:58.328761Z",
  "overall": "critical",
  "publishWarnHours": 25,
  "publishCriticalHours": 30,
@@ -12,7 +12,7 @@
     {
      "name": "site build",
      "status": "ok",
-     "detail": "health snapshot generated 2026-12-24T07:13:44.909861Z"
+     "detail": "health snapshot generated 2026-12-24T07:16:58.328761Z"
     }
    ],
    "status": "ok"
@@ -263,7 +263,7 @@
     {
      "name": "catalog",
      "status": "ok",
-     "detail": "35 instruments, generated 9.6h ago"
+     "detail": "35 instruments, generated 9.7h ago"
     }
    ],
    "status": "ok"
@@ -291,7 +291,7 @@
     {
      "name": "ai publication",
      "status": "ok",
-     "detail": "state verified; last verified 2026-12-24T07:02:54.593605Z; retry due None"
+     "detail": "state started; last verified 2026-12-24T07:02:54.593605Z; retry due None"
     },
     {
      "name": "full publication",
@@ -301,7 +301,7 @@
     {
      "name": "inputs publication",
      "status": "ok",
-     "detail": "state started; last verified 2026-12-24T06:14:45.852434Z; retry due None"
+     "detail": "state verified; last verified 2026-12-24T07:14:47.361815Z; retry due None"
     },
     {
      "name": "transcripts publication",
@@ -324,7 +324,7 @@
     {
      "name": "corbanu-ai-capital-stack.service",
      "status": "ok",
-     "detail": "state inactive; last attempt Thu 2026-12-24 07:00:00 UTC; last successful completion Thu 2026-12-24 07:01:46 UTC"
+     "detail": "state activating; last attempt Thu 2026-12-24 07:15:18 UTC; last successful completion Thu 2026-12-24 07:01:46 UTC"
     },
     {
      "name": "pipeline-coverage-universe-transcripts.service",
@@ -349,12 +349,12 @@
     {
      "name": "pipeline-current-signal-catalog-sync.service",
      "status": "warn",
-     "detail": "state failed; last attempt Thu 2026-12-24 07:09:38 UTC; last successful completion Sun 2026-12-06 16:16:28 UTC"
+     "detail": "state failed; last attempt Thu 2026-12-24 07:14:39 UTC; last successful completion Sun 2026-12-06 16:16:28 UTC"
     },
     {
      "name": "corbanu-market-lens-retry.service",
      "status": "ok",
-     "detail": "state inactive; last attempt Thu 2026-12-24 07:13:32 UTC; last successful completion Thu 2026-12-24 07:13:32 UTC"
+     "detail": "state inactive; last attempt Thu 2026-12-24 07:16:48 UTC; last successful completion Thu 2026-12-24 07:16:48 UTC"
     },
     {
      "name": "pipeline-research-context-refresh.service",
@@ -379,7 +379,7 @@
     {
      "name": "corbanu-market-lens-inputs.service",
      "status": "ok",
-     "detail": "state activating; last attempt Thu 2026-12-24 07:05:06 UTC; last successful completion Thu 2026-12-24 06:14:05 UTC"
+     "detail": "state inactive; last attempt Thu 2026-12-24 07:05:06 UTC; last successful completion Thu 2026-12-24 07:14:08 UTC"
     }
    ],
    "status": "warn"
@@ -397,10 +397,10 @@
   },
   {
    "name": "corbanu-ai-capital-stack.service",
-   "state": "inactive",
+   "state": "activating",
    "result": "success",
-   "lastAttemptAt": "Thu 2026-12-24 07:00:00 UTC",
-   "lastExitAt": "Thu 2026-12-24 07:01:46 UTC",
+   "lastAttemptAt": "Thu 2026-12-24 07:15:18 UTC",
+   "lastExitAt": null,
    "exitStatus": "0",
    "lastSuccessAt": "Thu 2026-12-24 07:01:46 UTC"
   },
@@ -444,8 +444,8 @@
    "name": "pipeline-current-signal-catalog-sync.service",
    "state": "failed",
    "result": "exit-code",
-   "lastAttemptAt": "Thu 2026-12-24 07:09:38 UTC",
-   "lastExitAt": "Thu 2026-12-24 07:09:39 UTC",
+   "lastAttemptAt": "Thu 2026-12-24 07:14:39 UTC",
+   "lastExitAt": "Thu 2026-12-24 07:14:40 UTC",
    "exitStatus": "1",
    "lastSuccessAt": "Sun 2026-12-06 16:16:28 UTC"
   },
@@ -453,10 +453,10 @@
    "name": "corbanu-market-lens-retry.service",
    "state": "inactive",
    "result": "success",
-   "lastAttemptAt": "Thu 2026-12-24 07:13:32 UTC",
-   "lastExitAt": "Thu 2026-12-24 07:13:32 UTC",
+   "lastAttemptAt": "Thu 2026-12-24 07:16:48 UTC",
+   "lastExitAt": "Thu 2026-12-24 07:16:48 UTC",
    "exitStatus": "0",
-   "lastSuccessAt": "Thu 2026-12-24 07:13:32 UTC"
+   "lastSuccessAt": "Thu 2026-12-24 07:16:48 UTC"
   },
   {
    "name": "pipeline-research-context-refresh.service",
@@ -496,12 +496,12 @@
   },
   {
    "name": "corbanu-market-lens-inputs.service",
-   "state": "activating",
+   "state": "inactive",
    "result": "success",
    "lastAttemptAt": "Thu 2026-12-24 07:05:06 UTC",
-   "lastExitAt": null,
+   "lastExitAt": "Thu 2026-12-24 07:14:08 UTC",
    "exitStatus": "0",
-   "lastSuccessAt": "Thu 2026-12-24 06:14:05 UTC"
+   "lastSuccessAt": "Thu 2026-12-24 07:14:08 UTC"
   }
  ],
  "sources": [
@@ -2094,40 +2094,40 @@
   },
   {
    "name": "A100 rental ask",
-   "observedAt": "2026-12-24T07:00:00Z",
-   "lastSourceCheckAt": "2026-12-24T07:00:00Z",
+   "observedAt": "2026-12-24T07:15:00Z",
+   "lastSourceCheckAt": "2026-12-24T07:15:00Z",
    "updateMethod": "automatic rental offer search",
    "expectedUpdate": "every fifteen minutes",
    "state": "fresh"
   },
   {
    "name": "H100 rental ask",
-   "observedAt": "2026-12-24T07:00:00Z",
-   "lastSourceCheckAt": "2026-12-24T07:00:00Z",
+   "observedAt": "2026-12-24T07:15:00Z",
+   "lastSourceCheckAt": "2026-12-24T07:15:00Z",
    "updateMethod": "automatic rental offer search",
    "expectedUpdate": "every fifteen minutes",
    "state": "fresh"
   },
   {
    "name": "H200 rental ask",
-   "observedAt": "2026-12-24T07:00:00Z",
-   "lastSourceCheckAt": "2026-12-24T07:00:00Z",
+   "observedAt": "2026-12-24T07:15:00Z",
+   "lastSourceCheckAt": "2026-12-24T07:15:00Z",
    "updateMethod": "automatic rental offer search",
    "expectedUpdate": "every fifteen minutes",
    "state": "fresh"
   },
   {
    "name": "B200 rental ask",
-   "observedAt": "2026-12-24T07:00:00Z",
-   "lastSourceCheckAt": "2026-12-24T07:00:00Z",
+   "observedAt": "2026-12-24T07:15:00Z",
+   "lastSourceCheckAt": "2026-12-24T07:15:00Z",
    "updateMethod": "automatic rental offer search",
    "expectedUpdate": "every fifteen minutes",
    "state": "fresh"
   },
   {
    "name": "GB200 rental ask",
-   "observedAt": "2026-12-24T07:00:00Z",
-   "lastSourceCheckAt": "2026-12-24T07:00:00Z",
+   "observedAt": "2026-12-24T07:15:00Z",
+   "lastSourceCheckAt": "2026-12-24T07:15:00Z",
    "updateMethod": "automatic rental offer search",
    "expectedUpdate": "every fifteen minutes",
    "state": "fresh"
@@ -2164,9 +2164,9 @@
  "publishing": [
   {
    "mode": "ai",
-   "state": "verified",
-   "updatedAt": "2026-12-24T07:02:54.593605Z",
-   "lastAttemptAt": "2026-12-24T07:01:27.416568Z",
+   "state": "started",
+   "updatedAt": "2026-12-24T07:16:49.513776Z",
+   "lastAttemptAt": "2026-12-24T07:16:49.513776Z",
    "generatedAt": "2026-12-24T07:01:39.197367Z",
    "pushedAt": "2026-12-24T07:01:45.441150Z",
    "commit": "570f003bcb4ba5d0d88f5ba37e0316326d1c8785",
@@ -2190,16 +2190,16 @@
   },
   {
    "mode": "inputs",
-   "state": "started",
-   "updatedAt": "2026-12-24T07:06:27.409144Z",
+   "state": "verified",
+   "updatedAt": "2026-12-24T07:14:47.361815Z",
    "lastAttemptAt": "2026-12-24T07:06:27.409144Z",
-   "generatedAt": "2026-12-24T06:13:46.030788Z",
-   "pushedAt": "2026-12-24T06:13:57.663383Z",
-   "commit": "0cf7810b5ba5cd3a1a5979de6f9cc52cbe513939",
-   "lastSuccessAt": "2026-12-24T06:14:45.852434Z",
-   "verifiedAt": "2026-12-24T06:14:45.852434Z",
-   "verifiedCommit": "0cf7810b5ba5cd3a1a5979de6f9cc52cbe513939",
-   "deferredAt": "2026-12-24T06:14:07.549445Z"
+   "generatedAt": "2026-12-24T07:13:49.944366Z",
+   "pushedAt": "2026-12-24T07:14:00.335138Z",
+   "commit": "571e89847beedd8b6bff2beb814afb62a12531e5",
+   "lastSuccessAt": "2026-12-24T07:14:47.361815Z",
+   "verifiedAt": "2026-12-24T07:14:47.361815Z",
+   "verifiedCommit": "571e89847beedd8b6bff2beb814afb62a12531e5",
+   "deferredAt": "2026-12-24T07:14:08.374303Z"
   },
   {
    "mode": "transcripts",
