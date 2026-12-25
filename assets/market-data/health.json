@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:13:39.654460Z",
+ "generatedAt": "2026-12-25T12:14:05.997115Z",
  "overall": "critical",
  "publishWarnHours": 25,
  "publishCriticalHours": 30,
@@ -12,7 +12,7 @@
     {
      "name": "site build",
      "status": "ok",
-     "detail": "health snapshot generated 2026-12-25T12:13:39.654460Z"
+     "detail": "health snapshot generated 2026-12-25T12:14:05.997115Z"
     }
    ],
    "status": "ok"
@@ -263,7 +263,7 @@
     {
      "name": "catalog",
      "status": "ok",
-     "detail": "35 instruments, generated 14.5h ago"
+     "detail": "35 instruments, generated 14.6h ago"
     }
    ],
    "status": "ok"
@@ -300,8 +300,8 @@
     },
     {
      "name": "inputs publication",
-     "status": "ok",
-     "detail": "state started; last verified 2026-12-25T11:14:42.695942Z; retry due None"
+     "status": "warn",
+     "detail": "state deferred; last verified 2026-12-25T11:14:42.695942Z; retry due 2026-12-25T12:15:06.065413+00:00"
     },
     {
      "name": "transcripts publication",
@@ -354,7 +354,7 @@
     {
      "name": "corbanu-market-lens-retry.service",
      "status": "ok",
-     "detail": "state inactive; last attempt Fri 2026-12-25 12:13:24 UTC; last successful completion Fri 2026-12-25 12:13:24 UTC"
+     "detail": "state activating; last attempt Fri 2026-12-25 12:13:54 UTC; last successful completion Fri 2026-12-25 12:13:24 UTC"
     },
     {
      "name": "pipeline-research-context-refresh.service",
@@ -379,7 +379,7 @@
     {
      "name": "corbanu-market-lens-inputs.service",
      "status": "ok",
-     "detail": "state activating; last attempt Fri 2026-12-25 12:05:00 UTC; last successful completion Fri 2026-12-25 11:14:04 UTC"
+     "detail": "state inactive; last attempt Fri 2026-12-25 12:05:00 UTC; last successful completion Fri 2026-12-25 12:14:06 UTC"
     }
    ],
    "status": "warn"
@@ -451,10 +451,10 @@
   },
   {
    "name": "corbanu-market-lens-retry.service",
-   "state": "inactive",
+   "state": "activating",
    "result": "success",
-   "lastAttemptAt": "Fri 2026-12-25 12:13:24 UTC",
-   "lastExitAt": "Fri 2026-12-25 12:13:24 UTC",
+   "lastAttemptAt": "Fri 2026-12-25 12:13:54 UTC",
+   "lastExitAt": null,
    "exitStatus": "0",
    "lastSuccessAt": "Fri 2026-12-25 12:13:24 UTC"
   },
@@ -496,12 +496,12 @@
   },
   {
    "name": "corbanu-market-lens-inputs.service",
-   "state": "activating",
+   "state": "inactive",
    "result": "success",
    "lastAttemptAt": "Fri 2026-12-25 12:05:00 UTC",
-   "lastExitAt": null,
+   "lastExitAt": "Fri 2026-12-25 12:14:06 UTC",
    "exitStatus": "0",
-   "lastSuccessAt": "Fri 2026-12-25 11:14:04 UTC"
+   "lastSuccessAt": "Fri 2026-12-25 12:14:06 UTC"
   }
  ],
  "sources": [
@@ -2190,16 +2190,17 @@
   },
   {
    "mode": "inputs",
-   "state": "started",
-   "updatedAt": "2026-12-25T12:06:21.323871Z",
+   "state": "deferred",
+   "updatedAt": "2026-12-25T12:14:06.065390Z",
    "lastAttemptAt": "2026-12-25T12:06:21.323871Z",
-   "generatedAt": "2026-12-25T11:13:47.429887Z",
-   "pushedAt": "2026-12-25T11:13:57.495771Z",
-   "commit": "712bb4498a70ff5dd0a63b2fe7ed5fb7cb8f9737",
+   "generatedAt": "2026-12-25T12:13:45.839084Z",
+   "pushedAt": "2026-12-25T12:13:57.533701Z",
+   "commit": "399eb856156cfc4fb745b1fb6411808e1cab104d",
    "lastSuccessAt": "2026-12-25T11:14:42.695942Z",
    "verifiedAt": "2026-12-25T11:14:42.695942Z",
    "verifiedCommit": "712bb4498a70ff5dd0a63b2fe7ed5fb7cb8f9737",
-   "deferredAt": "2026-12-25T11:14:05.282977Z"
+   "deferredAt": "2026-12-25T12:14:06.065390Z",
+   "retryDueAt": "2026-12-25T12:15:06.065413+00:00"
   },
   {
    "mode": "transcripts",
