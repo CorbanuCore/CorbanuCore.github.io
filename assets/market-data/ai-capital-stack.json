@@ -5,54 +5,54 @@
     "tier1Alerts": 1,
     "tier2Alerts": 1
   },
-  "generatedAt": "2026-12-26T14:01:39.221857Z",
+  "generatedAt": "2026-12-26T14:16:23.774097Z",
   "gpuMarket": {
     "metrics": [
       {
-        "availableGpuCount": 75,
-        "capacityWeightedMedian": 0.683,
-        "machineCount": 36,
-        "max": 1.463,
-        "median": 0.754,
+        "availableGpuCount": 150,
+        "capacityWeightedMedian": 0.96,
+        "machineCount": 61,
+        "max": 1.467,
+        "median": 0.88,
         "min": 0.367,
-        "p10": 0.527,
-        "p90": 1.327,
+        "p10": 0.533,
+        "p90": 1.333,
         "sku": "A100",
         "status": "ok"
       },
       {
-        "availableGpuCount": 23,
+        "availableGpuCount": 15,
         "capacityWeightedMedian": 2.627,
-        "machineCount": 11,
-        "max": 3.776,
+        "machineCount": 9,
+        "max": 4.292,
         "median": 2.707,
-        "min": 1.933,
-        "p10": 2.387,
-        "p90": 3.4,
+        "min": 2.387,
+        "p10": 2.504,
+        "p90": 3.557,
         "sku": "H100",
         "status": "ok"
       },
       {
-        "availableGpuCount": 58,
-        "capacityWeightedMedian": 4.0,
-        "machineCount": 27,
-        "max": 5.263,
-        "median": 4.0,
-        "min": 2.577,
-        "p10": 3.413,
-        "p90": 4.579,
+        "availableGpuCount": 86,
+        "capacityWeightedMedian": 3.733,
+        "machineCount": 32,
+        "max": 5.051,
+        "median": 3.633,
+        "min": 3.2,
+        "p10": 3.347,
+        "p90": 4.267,
         "sku": "H200",
         "status": "ok"
       },
       {
-        "availableGpuCount": 68,
+        "availableGpuCount": 63,
         "capacityWeightedMedian": 7.812,
-        "machineCount": 17,
+        "machineCount": 16,
         "max": 15.0,
-        "median": 7.5,
+        "median": 7.656,
         "min": 6.926,
         "p10": 7.5,
-        "p90": 8.347,
+        "p90": 8.372,
         "sku": "B200",
         "status": "ok"
       },
@@ -69,7 +69,7 @@
         "status": "ok"
       }
     ],
-    "observedAt": "2026-12-26T14:00:00Z",
+    "observedAt": "2026-12-26T14:15:00Z",
     "source": "Vast.ai"
   },
   "headline": "Leading stress is emerging, but the full trigger is not active",
@@ -794,18 +794,13 @@
       "value": false
     },
     {
-      "change": -57.33,
+      "change": -40.0,
       "change_unit": "% from 90-day observed high",
       "column": "leading",
-      "display_value": "$0.68 / GPU-hour",
+      "display_value": "$0.96 / GPU-hour",
       "expected_update": "every fifteen minutes",
       "freshness": "fresh",
       "history": [
-        {
-          "availableGpuCount": 134,
-          "observedAt": "2026-09-27T14:15:00Z",
-          "value": 1.0
-        },
         {
           "availableGpuCount": 120,
           "observedAt": "2026-09-27T14:30:00Z",
@@ -39910,14 +39905,19 @@
           "availableGpuCount": 75,
           "observedAt": "2026-12-26T14:00:00Z",
           "value": 0.683
+        },
+        {
+          "availableGpuCount": 150,
+          "observedAt": "2026-12-26T14:15:00Z",
+          "value": 0.96
         }
       ],
       "indicator_id": "vast_a100_rental",
       "interpretation": "Capacity-weighted spot asks proxy marginal neocloud pricing power.",
       "label": "A100 rental ask",
-      "last_source_check_at": "2026-12-26T14:00:00Z",
-      "note": "75 GPUs across 36 machines. Building historical baseline.",
-      "observed_at": "2026-12-26T14:00:00Z",
+      "last_source_check_at": "2026-12-26T14:15:00Z",
+      "note": "150 GPUs across 61 machines. Building historical baseline.",
+      "observed_at": "2026-12-26T14:15:00Z",
       "review_due_at": null,
       "reviewed_at": null,
       "source": {
@@ -39931,7 +39931,7 @@
       "tier": 2,
       "unit": "USD per GPU-hour",
       "update_method": "automatic rental offer search",
-      "value": 0.683
+      "value": 0.96
     },
     {
       "change": -56.22,
@@ -39941,11 +39941,6 @@
       "expected_update": "every fifteen minutes",
       "freshness": "fresh",
       "history": [
-        {
-          "availableGpuCount": 52,
-          "observedAt": "2026-09-27T14:15:00Z",
-          "value": 2.587
-        },
         {
           "availableGpuCount": 51,
           "observedAt": "2026-09-27T14:30:00Z",
@@ -79040,14 +79035,19 @@
           "availableGpuCount": 23,
           "observedAt": "2026-12-26T14:00:00Z",
           "value": 2.627
+        },
+        {
+          "availableGpuCount": 15,
+          "observedAt": "2026-12-26T14:15:00Z",
+          "value": 2.627
         }
       ],
       "indicator_id": "vast_h100_rental",
       "interpretation": "Capacity-weighted spot asks proxy marginal neocloud pricing power.",
       "label": "H100 rental ask",
-      "last_source_check_at": "2026-12-26T14:00:00Z",
-      "note": "23 GPUs across 11 machines. At least 20% below 90-day high while Blackwell capacity is listed.",
-      "observed_at": "2026-12-26T14:00:00Z",
+      "last_source_check_at": "2026-12-26T14:15:00Z",
+      "note": "15 GPUs across 9 machines. At least 20% below 90-day high while Blackwell capacity is listed.",
+      "observed_at": "2026-12-26T14:15:00Z",
       "review_due_at": null,
       "reviewed_at": null,
       "source": {
@@ -79064,18 +79064,13 @@
       "value": 2.627
     },
     {
-      "change": -60.26,
+      "change": -62.91,
       "change_unit": "% from 90-day observed high",
       "column": "leading",
-      "display_value": "$4.00 / GPU-hour",
+      "display_value": "$3.73 / GPU-hour",
       "expected_update": "every fifteen minutes",
       "freshness": "fresh",
       "history": [
-        {
-          "availableGpuCount": 35,
-          "observedAt": "2026-09-27T14:15:00Z",
-          "value": 4.454
-        },
         {
           "availableGpuCount": 32,
           "observedAt": "2026-09-27T14:30:00Z",
@@ -118180,14 +118175,19 @@
           "availableGpuCount": 58,
           "observedAt": "2026-12-26T14:00:00Z",
           "value": 4.0
+        },
+        {
+          "availableGpuCount": 86,
+          "observedAt": "2026-12-26T14:15:00Z",
+          "value": 3.733
         }
       ],
       "indicator_id": "vast_h200_rental",
       "interpretation": "Capacity-weighted spot asks proxy marginal neocloud pricing power.",
       "label": "H200 rental ask",
-      "last_source_check_at": "2026-12-26T14:00:00Z",
-      "note": "58 GPUs across 27 machines. Building historical baseline.",
-      "observed_at": "2026-12-26T14:00:00Z",
+      "last_source_check_at": "2026-12-26T14:15:00Z",
+      "note": "86 GPUs across 32 machines. Building historical baseline.",
+      "observed_at": "2026-12-26T14:15:00Z",
       "review_due_at": null,
       "reviewed_at": null,
       "source": {
@@ -118201,7 +118201,7 @@
       "tier": 2,
       "unit": "USD per GPU-hour",
       "update_method": "automatic rental offer search",
-      "value": 4.0
+      "value": 3.733
     },
     {
       "change": -47.92,
@@ -118211,11 +118211,6 @@
       "expected_update": "every fifteen minutes",
       "freshness": "fresh",
       "history": [
-        {
-          "availableGpuCount": 15,
-          "observedAt": "2026-09-27T14:15:00Z",
-          "value": 6.875
-        },
         {
           "availableGpuCount": 6,
           "observedAt": "2026-09-27T14:30:00Z",
@@ -157065,14 +157060,19 @@
           "availableGpuCount": 68,
           "observedAt": "2026-12-26T14:00:00Z",
           "value": 7.812
+        },
+        {
+          "availableGpuCount": 63,
+          "observedAt": "2026-12-26T14:15:00Z",
+          "value": 7.812
         }
       ],
       "indicator_id": "vast_b200_rental",
       "interpretation": "Capacity-weighted spot asks proxy marginal neocloud pricing power.",
       "label": "B200 rental ask",
-      "last_source_check_at": "2026-12-26T14:00:00Z",
-      "note": "68 GPUs across 17 machines. Building historical baseline.",
-      "observed_at": "2026-12-26T14:00:00Z",
+      "last_source_check_at": "2026-12-26T14:15:00Z",
+      "note": "63 GPUs across 16 machines. Building historical baseline.",
+      "observed_at": "2026-12-26T14:15:00Z",
       "review_due_at": null,
       "reviewed_at": null,
       "source": {
@@ -178685,14 +178685,19 @@
           "availableGpuCount": 8,
           "observedAt": "2026-12-26T14:00:00Z",
           "value": 9.375
+        },
+        {
+          "availableGpuCount": 8,
+          "observedAt": "2026-12-26T14:15:00Z",
+          "value": 9.375
         }
       ],
       "indicator_id": "vast_gb200_rental",
       "interpretation": "Capacity-weighted spot asks proxy marginal neocloud pricing power.",
       "label": "GB200 rental ask",
-      "last_source_check_at": "2026-12-26T14:00:00Z",
+      "last_source_check_at": "2026-12-26T14:15:00Z",
       "note": "8 GPUs across 3 machines. Building historical baseline.",
-      "observed_at": "2026-12-26T14:00:00Z",
+      "observed_at": "2026-12-26T14:15:00Z",
       "review_due_at": null,
       "reviewed_at": null,
       "source": {
